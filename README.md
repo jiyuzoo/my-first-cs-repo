@@ -5,7 +5,7 @@
 - 정지유
 - 융합보안학과
 
-##Skills & Interests
+## Skills & Interests
 - C programming 기본
 - Java 기초
 - HTML/CSS/JS
